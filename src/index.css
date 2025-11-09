@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@keyframes dropdown {
+  0% {
+    opacity: 0;
+    transform: translateY(-5px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-dropdown {
+  animation: dropdown 0.3s forwards;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+  body{
+    padding: 0px;
+    margin: 0;
+  }
+
+/* src/index.css */
+body {
+  @apply bg-cover bg-center;
+  background-image: url('/BG\ \(1\).png');
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,300;1,400&display=swap');
+ @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;1,300;1,400&display=swap');
+
+
+
+
